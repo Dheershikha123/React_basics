@@ -1,0 +1,36 @@
+#root {
+  background-color: #121212;
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Gradient Colors */
+:root {
+  --gradient-primary: linear-gradient(90.21deg, #AA367C -5.91%, #4A2FBD 111.58%);
+  --bg-dark: #121212;
+  --bg-card: #151515;
+  --text-light: #B8B8B8;
+  --accent-pink: #AA367C;
+  --accent-purple: #4A2FBD;
+}
+
+/* Ensure dark theme applies to all elements */
+body, html {
+  background-color: #121212;
+  color: #fff;
+}
+
+/* Card styling with dark theme */
+.card {
+  background-color: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2em;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: rgba(170, 54, 124, 0.5);
+  box-shadow: 0 10px 30px rgba(170, 54, 124, 0.2);
+  transform: translateY(-8px);
+}

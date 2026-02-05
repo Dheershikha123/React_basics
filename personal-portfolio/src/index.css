@@ -1,0 +1,64 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #121212;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+section { 
+  padding: 60px 10%; 
+}
+
+h2 { 
+  font-size: 2.8rem; 
+  font-weight: 700;
+  margin-bottom: 30px; 
+  letter-spacing: 0.8px;
+}
+
+p { 
+  color: #B8B8B8; 
+  line-height: 1.6;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+a { 
+  color: inherit; 
+  text-decoration: none;
+  transition: 0.3s ease-in-out;
+}
+
+.card {
+  background: #151515;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+.card:hover { 
+  transform: translateY(-8px);
+  border-color: rgba(170, 54, 124, 0.5);
+  box-shadow: 0 10px 30px rgba(170, 54, 124, 0.2);
+}
+
+/* Float Animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(-10px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
